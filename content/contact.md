@@ -8,7 +8,7 @@
 </div>
 
 <div class="row">
-  <a href="mailto:blck-b@proton.me" style="display: inline-flex; align-items: center; text-decoration: none;">
+  <a href="mailto:blck@ik.me" style="display: inline-flex; align-items: center; text-decoration: none;">
     <img src="/email.svg" height="50" width="50" style="background-color: #CCCCFF; padding:5px; border-radius: 5px;"> &nbsp email 
   </a>
 </div>
